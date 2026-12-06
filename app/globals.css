@@ -190,3 +190,18 @@ body::before {
   color: #8a6d4b;
   cursor: pointer;
 }
+/* ---------- Disable pull-to-refresh ---------- */
+html,
+body {
+  overscroll-behavior-y: none;
+}
+.naam-btn,
+.btn {
+  touch-action: manipulation;
+}
+.naam-live {
+  text-align: center;
+  font-size: .9rem;
+  color: #8a6d4b;
+  margin-bottom: 14px;
+}
