@@ -1,3 +1,4 @@
+import PWA from "@/components/PWA";
 import Tabs from "@/components/Tabs";
 import BackButton from "@/components/BackButton";
 import "./globals.css";
@@ -10,6 +11,13 @@ const title = Rozha_One({ subsets: ["devanagari", "latin"], weight: "400", varia
 export const metadata = {
   title: "चालीसा संग्रह | Chalisa Sangrah",
   description: "Collection of Hindu devotional chalisas in Hindi",
+  applicationName: "चालीसा संग्रह",
+  appleWebApp: { capable: true, title: "चालीसा", statusBarStyle: "default" },
+  icons: { icon: "/icon-192", apple: "/icon-192" },
+};
+
+export const viewport = {
+  themeColor: "#e65100",
 };
 
 export default function RootLayout({ children }) {
@@ -23,6 +31,7 @@ export default function RootLayout({ children }) {
 <Tabs />
         <main className="container">{children}</main>
         <footer className="footer">जय श्री राम 🙏</footer>
+          <PWA />
       </body>
     </html>
   );
